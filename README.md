@@ -126,3 +126,12 @@ This lab exists to show why password storage choices matter. Every hash in this 
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+## Author
+
+Mohamed Abu Al-Saud Izzat
+Telegram: @A_Y_TR
+
+## Copyright
+
+© 2026 Mohamed Abu Al-Saud Izzat. All rights reserved.
