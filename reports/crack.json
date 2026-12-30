@@ -1,0 +1,1067 @@
+{
+  "cracked": [
+    {
+      "id": "md5-0",
+      "algorithm": "md5",
+      "password": "123456",
+      "attempts": 1,
+      "seconds": 0.0
+    },
+    {
+      "id": "sha1-0",
+      "algorithm": "sha1",
+      "password": "123456",
+      "attempts": 2,
+      "seconds": 0.0
+    },
+    {
+      "id": "sha256-0",
+      "algorithm": "sha256",
+      "password": "123456",
+      "attempts": 3,
+      "seconds": 0.0
+    },
+    {
+      "id": "bcrypt-12-0",
+      "algorithm": "bcrypt:12",
+      "password": "123456",
+      "attempts": 4,
+      "seconds": 0.1986
+    },
+    {
+      "id": "argon2id-0",
+      "algorithm": "argon2id",
+      "password": "123456",
+      "attempts": 5,
+      "seconds": 0.3081
+    },
+    {
+      "id": "md5-1",
+      "algorithm": "md5",
+      "password": "password",
+      "attempts": 97,
+      "seconds": 0.9283
+    },
+    {
+      "id": "sha1-1",
+      "algorithm": "sha1",
+      "password": "password",
+      "attempts": 98,
+      "seconds": 0.9284
+    },
+    {
+      "id": "sha256-1",
+      "algorithm": "sha256",
+      "password": "password",
+      "attempts": 99,
+      "seconds": 0.9284
+    },
+    {
+      "id": "bcrypt-12-1",
+      "algorithm": "bcrypt:12",
+      "password": "password",
+      "attempts": 100,
+      "seconds": 1.126
+    },
+    {
+      "id": "argon2id-1",
+      "algorithm": "argon2id",
+      "password": "password",
+      "attempts": 101,
+      "seconds": 1.2313
+    },
+    {
+      "id": "md5-2",
+      "algorithm": "md5",
+      "password": "12345678",
+      "attempts": 188,
+      "seconds": 1.5299
+    },
+    {
+      "id": "sha1-2",
+      "algorithm": "sha1",
+      "password": "12345678",
+      "attempts": 189,
+      "seconds": 1.5299
+    },
+    {
+      "id": "sha256-2",
+      "algorithm": "sha256",
+      "password": "12345678",
+      "attempts": 190,
+      "seconds": 1.5299
+    },
+    {
+      "id": "bcrypt-12-2",
+      "algorithm": "bcrypt:12",
+      "password": "12345678",
+      "attempts": 191,
+      "seconds": 1.7225
+    },
+    {
+      "id": "argon2id-2",
+      "algorithm": "argon2id",
+      "password": "12345678",
+      "attempts": 192,
+      "seconds": 1.829
+    },
+    {
+      "id": "md5-3",
+      "algorithm": "md5",
+      "password": "qwerty",
+      "attempts": 274,
+      "seconds": 1.8292
+    },
+    {
+      "id": "sha1-3",
+      "algorithm": "sha1",
+      "password": "qwerty",
+      "attempts": 275,
+      "seconds": 1.8292
+    },
+    {
+      "id": "sha256-3",
+      "algorithm": "sha256",
+      "password": "qwerty",
+      "attempts": 276,
+      "seconds": 1.8292
+    },
+    {
+      "id": "md5-4",
+      "algorithm": "md5",
+      "password": "abc123",
+      "attempts": 355,
+      "seconds": 1.8292
+    },
+    {
+      "id": "sha1-4",
+      "algorithm": "sha1",
+      "password": "abc123",
+      "attempts": 356,
+      "seconds": 1.8292
+    },
+    {
+      "id": "sha256-4",
+      "algorithm": "sha256",
+      "password": "abc123",
+      "attempts": 357,
+      "seconds": 1.8292
+    },
+    {
+      "id": "md5-5",
+      "algorithm": "md5",
+      "password": "letmein",
+      "attempts": 433,
+      "seconds": 1.8293
+    },
+    {
+      "id": "sha1-5",
+      "algorithm": "sha1",
+      "password": "letmein",
+      "attempts": 434,
+      "seconds": 1.8293
+    },
+    {
+      "id": "sha256-5",
+      "algorithm": "sha256",
+      "password": "letmein",
+      "attempts": 435,
+      "seconds": 1.8293
+    },
+    {
+      "id": "md5-6",
+      "algorithm": "md5",
+      "password": "admin",
+      "attempts": 508,
+      "seconds": 1.8293
+    },
+    {
+      "id": "sha1-6",
+      "algorithm": "sha1",
+      "password": "admin",
+      "attempts": 509,
+      "seconds": 1.8293
+    },
+    {
+      "id": "sha256-6",
+      "algorithm": "sha256",
+      "password": "admin",
+      "attempts": 510,
+      "seconds": 1.8293
+    },
+    {
+      "id": "md5-7",
+      "algorithm": "md5",
+      "password": "welcome",
+      "attempts": 580,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha1-7",
+      "algorithm": "sha1",
+      "password": "welcome",
+      "attempts": 581,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha256-7",
+      "algorithm": "sha256",
+      "password": "welcome",
+      "attempts": 582,
+      "seconds": 1.8294
+    },
+    {
+      "id": "md5-8",
+      "algorithm": "md5",
+      "password": "monkey",
+      "attempts": 649,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha1-8",
+      "algorithm": "sha1",
+      "password": "monkey",
+      "attempts": 650,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha256-8",
+      "algorithm": "sha256",
+      "password": "monkey",
+      "attempts": 651,
+      "seconds": 1.8294
+    },
+    {
+      "id": "md5-9",
+      "algorithm": "md5",
+      "password": "dragon",
+      "attempts": 715,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha1-9",
+      "algorithm": "sha1",
+      "password": "dragon",
+      "attempts": 716,
+      "seconds": 1.8294
+    },
+    {
+      "id": "sha256-9",
+      "algorithm": "sha256",
+      "password": "dragon",
+      "attempts": 717,
+      "seconds": 1.8294
+    },
+    {
+      "id": "md5-10",
+      "algorithm": "md5",
+      "password": "football",
+      "attempts": 778,
+      "seconds": 1.8295
+    },
+    {
+      "id": "sha1-10",
+      "algorithm": "sha1",
+      "password": "football",
+      "attempts": 779,
+      "seconds": 1.8295
+    },
+    {
+      "id": "sha256-10",
+      "algorithm": "sha256",
+      "password": "football",
+      "attempts": 780,
+      "seconds": 1.8295
+    },
+    {
+      "id": "md5-11",
+      "algorithm": "md5",
+      "password": "iloveyou",
+      "attempts": 838,
+      "seconds": 1.8295
+    },
+    {
+      "id": "sha1-11",
+      "algorithm": "sha1",
+      "password": "iloveyou",
+      "attempts": 839,
+      "seconds": 1.8295
+    },
+    {
+      "id": "sha256-11",
+      "algorithm": "sha256",
+      "password": "iloveyou",
+      "attempts": 840,
+      "seconds": 1.8295
+    },
+    {
+      "id": "md5-12",
+      "algorithm": "md5",
+      "password": "sunshine",
+      "attempts": 895,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha1-12",
+      "algorithm": "sha1",
+      "password": "sunshine",
+      "attempts": 896,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha256-12",
+      "algorithm": "sha256",
+      "password": "sunshine",
+      "attempts": 897,
+      "seconds": 1.8296
+    },
+    {
+      "id": "md5-13",
+      "algorithm": "md5",
+      "password": "princess",
+      "attempts": 949,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha1-13",
+      "algorithm": "sha1",
+      "password": "princess",
+      "attempts": 950,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha256-13",
+      "algorithm": "sha256",
+      "password": "princess",
+      "attempts": 951,
+      "seconds": 1.8296
+    },
+    {
+      "id": "md5-14",
+      "algorithm": "md5",
+      "password": "shadow",
+      "attempts": 1000,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha1-14",
+      "algorithm": "sha1",
+      "password": "shadow",
+      "attempts": 1001,
+      "seconds": 1.8296
+    },
+    {
+      "id": "sha256-14",
+      "algorithm": "sha256",
+      "password": "shadow",
+      "attempts": 1002,
+      "seconds": 1.8296
+    },
+    {
+      "id": "md5-15",
+      "algorithm": "md5",
+      "password": "master",
+      "attempts": 1048,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha1-15",
+      "algorithm": "sha1",
+      "password": "master",
+      "attempts": 1049,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha256-15",
+      "algorithm": "sha256",
+      "password": "master",
+      "attempts": 1050,
+      "seconds": 1.8297
+    },
+    {
+      "id": "md5-16",
+      "algorithm": "md5",
+      "password": "superman",
+      "attempts": 1093,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha1-16",
+      "algorithm": "sha1",
+      "password": "superman",
+      "attempts": 1094,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha256-16",
+      "algorithm": "sha256",
+      "password": "superman",
+      "attempts": 1095,
+      "seconds": 1.8297
+    },
+    {
+      "id": "md5-17",
+      "algorithm": "md5",
+      "password": "michael",
+      "attempts": 1135,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha1-17",
+      "algorithm": "sha1",
+      "password": "michael",
+      "attempts": 1136,
+      "seconds": 1.8297
+    },
+    {
+      "id": "sha256-17",
+      "algorithm": "sha256",
+      "password": "michael",
+      "attempts": 1137,
+      "seconds": 1.8297
+    },
+    {
+      "id": "md5-18",
+      "algorithm": "md5",
+      "password": "trustno1",
+      "attempts": 1174,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha1-18",
+      "algorithm": "sha1",
+      "password": "trustno1",
+      "attempts": 1175,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha256-18",
+      "algorithm": "sha256",
+      "password": "trustno1",
+      "attempts": 1176,
+      "seconds": 1.8298
+    },
+    {
+      "id": "md5-19",
+      "algorithm": "md5",
+      "password": "password1",
+      "attempts": 1210,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha1-19",
+      "algorithm": "sha1",
+      "password": "password1",
+      "attempts": 1211,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha256-19",
+      "algorithm": "sha256",
+      "password": "password1",
+      "attempts": 1212,
+      "seconds": 1.8298
+    },
+    {
+      "id": "md5-20",
+      "algorithm": "md5",
+      "password": "admin123",
+      "attempts": 1243,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha1-20",
+      "algorithm": "sha1",
+      "password": "admin123",
+      "attempts": 1244,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha256-20",
+      "algorithm": "sha256",
+      "password": "admin123",
+      "attempts": 1245,
+      "seconds": 1.8298
+    },
+    {
+      "id": "md5-21",
+      "algorithm": "md5",
+      "password": "root",
+      "attempts": 1273,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha1-21",
+      "algorithm": "sha1",
+      "password": "root",
+      "attempts": 1274,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha256-21",
+      "algorithm": "sha256",
+      "password": "root",
+      "attempts": 1275,
+      "seconds": 1.8298
+    },
+    {
+      "id": "md5-22",
+      "algorithm": "md5",
+      "password": "toor",
+      "attempts": 1300,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha1-22",
+      "algorithm": "sha1",
+      "password": "toor",
+      "attempts": 1301,
+      "seconds": 1.8298
+    },
+    {
+      "id": "sha256-22",
+      "algorithm": "sha256",
+      "password": "toor",
+      "attempts": 1302,
+      "seconds": 1.8298
+    },
+    {
+      "id": "md5-23",
+      "algorithm": "md5",
+      "password": "guest",
+      "attempts": 1324,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-23",
+      "algorithm": "sha1",
+      "password": "guest",
+      "attempts": 1325,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-23",
+      "algorithm": "sha256",
+      "password": "guest",
+      "attempts": 1326,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-24",
+      "algorithm": "md5",
+      "password": "changeme",
+      "attempts": 1345,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-24",
+      "algorithm": "sha1",
+      "password": "changeme",
+      "attempts": 1346,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-24",
+      "algorithm": "sha256",
+      "password": "changeme",
+      "attempts": 1347,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-25",
+      "algorithm": "md5",
+      "password": "Summer2026!",
+      "attempts": 1363,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-25",
+      "algorithm": "sha1",
+      "password": "Summer2026!",
+      "attempts": 1364,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-25",
+      "algorithm": "sha256",
+      "password": "Summer2026!",
+      "attempts": 1365,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-26",
+      "algorithm": "md5",
+      "password": "P@ssw0rd",
+      "attempts": 1378,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-26",
+      "algorithm": "sha1",
+      "password": "P@ssw0rd",
+      "attempts": 1379,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-26",
+      "algorithm": "sha256",
+      "password": "P@ssw0rd",
+      "attempts": 1380,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-27",
+      "algorithm": "md5",
+      "password": "qwerty123",
+      "attempts": 1390,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-27",
+      "algorithm": "sha1",
+      "password": "qwerty123",
+      "attempts": 1391,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-27",
+      "algorithm": "sha256",
+      "password": "qwerty123",
+      "attempts": 1392,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-28",
+      "algorithm": "md5",
+      "password": "1q2w3e4r",
+      "attempts": 1399,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-28",
+      "algorithm": "sha1",
+      "password": "1q2w3e4r",
+      "attempts": 1400,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha256-28",
+      "algorithm": "sha256",
+      "password": "1q2w3e4r",
+      "attempts": 1401,
+      "seconds": 1.8299
+    },
+    {
+      "id": "md5-29",
+      "algorithm": "md5",
+      "password": "zaq12wsx",
+      "attempts": 1405,
+      "seconds": 1.8299
+    },
+    {
+      "id": "sha1-29",
+      "algorithm": "sha1",
+      "password": "zaq12wsx",
+      "attempts": 1406,
+      "seconds": 1.83
+    },
+    {
+      "id": "sha256-29",
+      "algorithm": "sha256",
+      "password": "zaq12wsx",
+      "attempts": 1407,
+      "seconds": 1.83
+    }
+  ],
+  "uncracked": [],
+  "attempts": 1407,
+  "seconds": 1.83,
+  "rate": 768.9,
+  "limit_seconds": 25.0,
+  "targets": [
+    {
+      "id": "md5-0",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-0",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-0",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "bcrypt-12-0",
+      "algorithm": "bcrypt:12"
+    },
+    {
+      "id": "argon2id-0",
+      "algorithm": "argon2id"
+    },
+    {
+      "id": "md5-1",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-1",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-1",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "bcrypt-12-1",
+      "algorithm": "bcrypt:12"
+    },
+    {
+      "id": "argon2id-1",
+      "algorithm": "argon2id"
+    },
+    {
+      "id": "md5-2",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-2",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-2",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "bcrypt-12-2",
+      "algorithm": "bcrypt:12"
+    },
+    {
+      "id": "argon2id-2",
+      "algorithm": "argon2id"
+    },
+    {
+      "id": "md5-3",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-3",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-3",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-4",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-4",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-4",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-5",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-5",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-5",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-6",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-6",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-6",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-7",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-7",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-7",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-8",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-8",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-8",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-9",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-9",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-9",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-10",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-10",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-10",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-11",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-11",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-11",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-12",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-12",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-12",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-13",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-13",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-13",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-14",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-14",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-14",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-15",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-15",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-15",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-16",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-16",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-16",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-17",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-17",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-17",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-18",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-18",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-18",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-19",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-19",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-19",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-20",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-20",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-20",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-21",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-21",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-21",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-22",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-22",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-22",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-23",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-23",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-23",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-24",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-24",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-24",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-25",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-25",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-25",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-26",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-26",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-26",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-27",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-27",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-27",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-28",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-28",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-28",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "md5-29",
+      "algorithm": "md5"
+    },
+    {
+      "id": "sha1-29",
+      "algorithm": "sha1"
+    },
+    {
+      "id": "sha256-29",
+      "algorithm": "sha256"
+    }
+  ]
+}

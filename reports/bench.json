@@ -1,0 +1,50 @@
+[
+  {
+    "name": "MD5",
+    "rate": 1589962.3298823065,
+    "seconds_per_hash": 6.289457185278238e-07,
+    "kind": "fast"
+  },
+  {
+    "name": "SHA1",
+    "rate": 1726341.0624167435,
+    "seconds_per_hash": 5.79259812426681e-07,
+    "kind": "fast"
+  },
+  {
+    "name": "SHA256",
+    "rate": 1757839.5007219987,
+    "seconds_per_hash": 5.688801506561146e-07,
+    "kind": "fast"
+  },
+  {
+    "name": "bcrypt cost 10",
+    "rate": 19.78463602622683,
+    "seconds_per_hash": 0.050544270750009446,
+    "kind": "slow"
+  },
+  {
+    "name": "bcrypt cost 12",
+    "rate": 5.0223257509385615,
+    "seconds_per_hash": 0.19911093974999972,
+    "kind": "slow"
+  },
+  {
+    "name": "argon2id m=19MiB t=2",
+    "rate": 55.91596293011516,
+    "seconds_per_hash": 0.017883980666662563,
+    "kind": "slow"
+  },
+  {
+    "name": "argon2id m=64MiB t=3",
+    "rate": 9.421080329224129,
+    "seconds_per_hash": 0.10614493933333809,
+    "kind": "slow"
+  },
+  {
+    "name": "argon2id m=256MiB t=3",
+    "rate": 2.1374846682765813,
+    "seconds_per_hash": 0.46783961300002375,
+    "kind": "slow"
+  }
+]
